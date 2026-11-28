@@ -26,7 +26,7 @@ protected:
 private:
 	//========模型参数========//
 
-	double KE;   //马斯京根法演算参数，h，敏感，KE = N * ∆t
+	double KE;   //马斯京根法演算参数，h，敏感，KE = N * KL
 
 	double XE;   //马斯京根法演算参数，敏感，0.0~0.5
 

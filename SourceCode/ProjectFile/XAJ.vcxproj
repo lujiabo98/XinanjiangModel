@@ -84,6 +84,7 @@
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\HeaderFile;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
@@ -96,6 +97,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
     <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\HeaderFile;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <WarningLevel>Level3</WarningLevel>
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
@@ -112,6 +114,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\HeaderFile;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
@@ -124,6 +127,7 @@
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\HeaderFile;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <WarningLevel>Level3</WarningLevel>
       <FunctionLevelLinking>true</FunctionLevelLinking>
       <IntrinsicFunctions>true</IntrinsicFunctions>
@@ -139,23 +143,23 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Confluence.cpp" />
-    <ClCompile Include="Data.cpp" />
-    <ClCompile Include="Evapotranspiration.cpp" />
-    <ClCompile Include="Muskingum.cpp" />
-    <ClCompile Include="Runoff.cpp" />
-    <ClCompile Include="Source.cpp" />
-    <ClCompile Include="Watershed.cpp" />
-    <ClCompile Include="XinanjiangModel.cpp" />
+    <ClCompile Include="..\SourceFile\Confluence.cpp" />
+    <ClCompile Include="..\SourceFile\Data.cpp" />
+    <ClCompile Include="..\SourceFile\Evapotranspiration.cpp" />
+    <ClCompile Include="..\SourceFile\Muskingum.cpp" />
+    <ClCompile Include="..\SourceFile\Runoff.cpp" />
+    <ClCompile Include="..\SourceFile\Source.cpp" />
+    <ClCompile Include="..\SourceFile\Watershed.cpp" />
+    <ClCompile Include="..\SourceFile\XinanjiangModel.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Confluence.h" />
-    <ClInclude Include="Data.h" />
-    <ClInclude Include="Evapotranspiration.h" />
-    <ClInclude Include="Muskingum.h" />
-    <ClInclude Include="Runoff.h" />
-    <ClInclude Include="Source.h" />
-    <ClInclude Include="Watershed.h" />
+    <ClInclude Include="..\HeaderFile\Confluence.h" />
+    <ClInclude Include="..\HeaderFile\Data.h" />
+    <ClInclude Include="..\HeaderFile\Evapotranspiration.h" />
+    <ClInclude Include="..\HeaderFile\Muskingum.h" />
+    <ClInclude Include="..\HeaderFile\Runoff.h" />
+    <ClInclude Include="..\HeaderFile\Source.h" />
+    <ClInclude Include="..\HeaderFile\Watershed.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
