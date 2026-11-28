@@ -60,7 +60,7 @@ public:
 
 	double m_CR;   //日模型河网蓄水消退系数，敏感
 
-	double m_KE;   //马斯京根法演算参数/h，敏感，KE = N * ∆t，N为河道分段数
+	double m_KE;   //马斯京根法演算参数/h，敏感，KE = N * KL，N为河道分段数
 
 	double m_XE;   //马斯京根法演算参数，敏感，0.0~0.5
 };

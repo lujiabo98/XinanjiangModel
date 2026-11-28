@@ -72,7 +72,7 @@ void Confluence::calculate()
 	CRD = pow(CR, 1.0 / M);   //计算时段内河网蓄水消退系数
 
 	//坡地汇流
-	U = F / 3.6 / 24;   //单位转换系数
+	U = F / 3.6 / dt;   // Convert depth (mm per step) over F (km^2) to m^3/s.
 
 	QS = CSD * QS + (1 - CSD) * (RS + RIM) * U;   //地面径流流入地面径流水库，
 	                                              //经过消退(CSD)，成为地面径流对河网的总入流QS
@@ -93,7 +93,7 @@ void Confluence::calculate()
 	}
 	else
 	{
-		QU = CRD * QU + (1 - CRD) * QT;   //线性水库法
+		QU = CRD * QU0 + (1 - CRD) * QT;   //线性水库法
 		                                  //只有在单元流域面积较大或流域坡面汇流极其复杂时
 		                                  //才考虑单元面积内的河网汇流
 	}

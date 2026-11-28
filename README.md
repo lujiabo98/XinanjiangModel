@@ -14,6 +14,13 @@ CSDN博客 [https://blog.csdn.net/weixin_43012724?type=blog](https://blog.csdn.n
 ## 仅使用可执行程序XAJ.exe
 从XinanjiangModel/Example中下载全部文件，按照示例修改输入文件，双击XAJ.exe即可运行输出流域出口断面流量过程Q.txt。
 
+## 小时尺度运行
+
+1. 从修复源码重新编译 Release x64 的 `XAJ.exe`。在 Visual Studio 中打开 `SourceCode/ProjectFile/XAJ.vcxproj`。项目默认使用 VS 2019 的 v142；Visual Studio 2022 用户可以在开发者命令提示符里执行 `msbuild SourceCode\ProjectFile\XAJ.vcxproj /p:Configuration=Release /p:Platform=x64 /p:PlatformToolset=v143`。
+2. 将新编译的程序与 `P.txt`、`EM.txt`、`watershed.txt`、`parameter.txt` 和 `time.txt` 放在同一目录。`time.txt` 填写步长（小时），逐时运行时填 `1`。每行 P 和 EM 是对应一个时段的累计深度，单位为 mm。输出 `Q.txt` 的单位为 m³/s。
+3. `KI`、`KG`、`CS`、`CI`、`CG`、`CR` 仍是日系数，程序会按 `time.txt` 换算。`KE` 是整段河道传播时间（小时），`XE` 取值 0 至 0.5。程序保留整段传播时间并自动选取使马斯京根系数非负的分段数。若报出没有可行分段，检查 `KE`、`XE` 和时间步长是否匹配。
+4. 可用 `python tests/hourly_check.py --fixed <新编译的 XAJ.exe>` 生成合成输入并检查 1、6、24 小时下的洪量和退水。加上 `--old Example/XAJ.exe` 可以复现旧程序的时段换算错误。呈村的原日算例仍可用 `Example/Q.txt` 做回归。仓库中既有的 `Example/XAJ.exe` 可用于这个前后对照。
+
 ## 修改源码
 如果想对新安江模型的代码进行修改，可从XinanjiangModel/SourceCode中下载全部文件，包括头文件、源文件和工程文件，使用Visual Studio 2019打开工程文件，即可修改源码。
 

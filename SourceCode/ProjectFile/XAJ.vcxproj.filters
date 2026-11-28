@@ -15,51 +15,51 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="XinanjiangModel.cpp">
+    <ClCompile Include="..\SourceFile\XinanjiangModel.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="Data.cpp">
+    <ClCompile Include="..\SourceFile\Data.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="Watershed.cpp">
+    <ClCompile Include="..\SourceFile\Watershed.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="Evapotranspiration.cpp">
+    <ClCompile Include="..\SourceFile\Evapotranspiration.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="Runoff.cpp">
+    <ClCompile Include="..\SourceFile\Runoff.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="Source.cpp">
+    <ClCompile Include="..\SourceFile\Source.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="Confluence.cpp">
+    <ClCompile Include="..\SourceFile\Confluence.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="Muskingum.cpp">
+    <ClCompile Include="..\SourceFile\Muskingum.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Data.h">
+    <ClInclude Include="..\HeaderFile\Data.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Watershed.h">
+    <ClInclude Include="..\HeaderFile\Watershed.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Evapotranspiration.h">
+    <ClInclude Include="..\HeaderFile\Evapotranspiration.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Runoff.h">
+    <ClInclude Include="..\HeaderFile\Runoff.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Source.h">
+    <ClInclude Include="..\HeaderFile\Source.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Confluence.h">
+    <ClInclude Include="..\HeaderFile\Confluence.h">
       <Filter>头文件</Filter>
     </ClInclude>
-    <ClInclude Include="Muskingum.h">
+    <ClInclude Include="..\HeaderFile\Muskingum.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>

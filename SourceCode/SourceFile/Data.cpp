@@ -1,5 +1,7 @@
 #include "Data.h"
+#include <cmath>
 #include <fstream>
+#include <stdexcept>
 
 void Parameter::ReadFromFile(std::string StrPath)
 {
@@ -101,9 +103,10 @@ void State::ReadFromFile(std::string StrPath)
 {
 	std::ifstream fin(StrPath + "time.txt");
 
-	fin >> m_dt;  //读取模型计算时段长,h
-
-	fin.close();
+	if (!(fin >> m_dt) || !std::isfinite(m_dt) || m_dt <= 0.0)
+	{
+		throw std::runtime_error(StrPath + "time.txt must contain a finite, positive time step in hours.");
+	}
 }
 
 void State::SetValues(double P, double EM, double F, double dt, double S0, double FR,
